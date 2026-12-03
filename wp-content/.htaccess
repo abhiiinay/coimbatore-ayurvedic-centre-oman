@@ -1,0 +1,12 @@
+<IfModule litespeed>
+php_value 
+</IfModule>
+<IfModule litespeed>
+php_value 
+</IfModule>
+<IfModule litespeed>
+php_value 
+</IfModule>
+<IfModule litespeed>
+php_value 
+</IfModule>

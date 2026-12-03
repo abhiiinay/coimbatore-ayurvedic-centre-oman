@@ -1,0 +1,408 @@
+/*------------------------------------
+  4. RESET & BASE STYLES
+------------------------------------*/
+
+html {
+  overflow-x: hidden;
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0 auto;
+  width: 100%;
+  height: 100%;
+  font-family: $body-font;
+  font-size: 18px;
+  line-height: 35px;
+  color: $black;
+  background-color: $white;
+  position: relative;
+  z-index: 1;
+  @include transition(all 0.3s ease);
+
+  @include respond-below(tab) {
+    font-size: 16px;
+    line-height: 30px;
+  }
+
+  &::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  &::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px rgba($black, 0.5);
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: $black;
+    outline: 1px solid $black;
+  }
+}
+
+[data-scroll-container] {
+  overflow: hidden;
+}
+
+[data-scroll-section] {
+  position: relative;
+}
+
+/*------------------------------------
+  TYPOGRAPHY
+------------------------------------*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+button,
+input,
+select,
+textarea,
+optgroup {
+  font-family: $theme-font;
+  @include transition(all 0.3s ease);
+}
+
+p,
+li {
+  @include transition(all 0.3s ease);
+  font-family: $body-font;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+p {
+  margin-bottom: 15px;
+  line-height: 2;
+  font-weight: normal;
+}
+
+ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+li {
+  list-style: none;
+  line-height: 2;
+  margin: 0;
+  padding: 0;
+}
+
+a,
+button {
+  text-decoration: none;
+  color: inherit;
+  outline: none !important;
+  box-shadow: none !important;
+
+  &:hover,
+  &:focus {
+    text-decoration: none;
+    color: inherit;
+  }
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.digits {
+  font-family: "Noto Sans", sans-serif;
+}
+
+.page-link {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  color: transparent;
+  font-size: 0;
+}
+
+/*------------------------------------
+  IMAGES & SVG
+------------------------------------*/
+
+img,
+svg {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+  border-style: none;
+}
+
+/*------------------------------------
+  UTILITIES
+------------------------------------*/
+
+.is_relative {
+  position: relative;
+}
+
+.o-hidden {
+  overflow: hidden;
+}
+
+.hidden {
+  display: none !important;
+  visibility: hidden;
+}
+
+.align-center {
+  align-items: center;
+}
+
+section,
+div,
+footer {
+  scroll-margin-top: 150px;
+}
+
+audio,
+canvas,
+progress,
+video {
+  display: inline-block;
+  vertical-align: baseline;
+}
+
+/*------------------------------------
+  STRUCTURE
+------------------------------------*/
+
+section,
+header,
+footer,
+main {
+  @extend %all-section;
+  @extend %flh;
+  position: relative;
+}
+
+/*------------------------------------
+  CONTAINERS
+------------------------------------*/
+
+@mixin make-container {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+
+  padding-left: 1rem;
+  padding-right: 1rem;
+
+  @include respond-above(sm) {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  @include respond-above(md) {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  @include respond-above(tab) {
+    padding-left: 3.12rem;
+    padding-right: 3.125rem;
+  }
+
+  @include respond-above(laptop) {
+    padding-left: 6.75rem; // 108px
+    padding-right: 6.75rem;
+  }
+}
+
+.custom-container {
+  @include make-container();
+}
+
+.mainContent {
+  padding: 30px 0;
+
+  @include respond-above(sm) {
+    padding: 50px 0;
+  }
+
+  @include respond-above(laptop) {
+    padding: 80px 0;
+  }
+
+  @include respond-above(desktop) {
+    padding: 100px 0;
+  }
+}
+
+/*------------------------------------
+  TRANSITIONS
+------------------------------------*/
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+button,
+input,
+select,
+textarea,
+img,
+svg {
+  @include transition(all 0.3s ease);
+}
+
+
+/*------------------------------------
+  THEME BUTTON
+------------------------------------*/
+
+.site-btn {
+  background-color: $black;
+  border: 1px solid $black;
+  color: $white;
+  padding: 5px 5px;
+  padding-left: 30px;
+  display: inline-flex;
+  align-items: center;
+  text-transform: capitalize;
+  gap: 30px;
+  border-radius: 50px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+
+  .text {
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 500;
+  }
+
+  .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    background-color: $primary;
+    border: 1px solid rgba($color: $white, $alpha: .15);
+    transition: all .5s ease;
+
+    img,
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    svg {
+      fill: $white;
+
+      path {
+        fill: $white !important;
+      }
+    }
+  }
+
+  &:hover {
+    color: $white;
+    border-color: $primary;
+    background-color: $primary;
+
+    .icon {
+      border: 1px solid rgba($color: $yellow, $alpha: .5);
+
+      svg {
+        path {
+          fill: $yellow !important;
+        }
+      }
+    }
+  }
+
+  &.btn-fill {
+    background-color: $white;
+    color: $primary;
+    border-color: $white;
+
+    &:hover {
+      background-color: transparent;
+      color: $white;
+
+      .icon {
+        background-color: $white;
+        border-color: $white;
+
+        svg {
+          path {
+            fill: $primary !important;
+          }
+        }
+      }
+    }
+  }
+
+  &.btn-stroke {
+    background-color: transparent;
+    border-color: $white;
+    color: $white;
+
+    .icon {
+      background-color: $white;
+      border-color: $white;
+
+      svg {
+        path {
+          fill: $primary !important;
+        }
+      }
+    }
+
+    &:hover {
+      background-color: $white;
+      color: $primary;
+      border-color: $white;
+
+      .icon {
+        background-color: $primary;
+        border-color: rgba($color: $yellow, $alpha: .5);
+
+        svg {
+          path {
+            fill: $yellow !important;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+=== BLOG SECTIONS DEBUG ===
+POST ID: 302
+ALL POST KEYS:
+  avp_blog_nonce => 64d4dd4e3b
+  avp_blog_sections_nonce => 2198f9cf6c
+  avp_blog_sections_submitted => 1
+  blog_section_title_0 => The Ayurvedic Concept of Daily Self-Care
+  blog_section_content_0 => Ayurveda emphasizes the importance of daily habits that protect the body from illness and maintain internal balance. These practices, known as Dinacharya, include routines such as proper waking time, 
+  blog_section_title_1 => Benefits of Abhyanga
+  blog_section_content_1 => Abhyanga offers multiple physical and mental health benefits when practiced regularly. The warm herbal oils penetrate the skin and support deeper tissues such as muscles, joints, and nerves.
+
+Some o
+  blog_section_title_2 => Herbal Oils Traditionally Used in Abhyanga
+  blog_section_content_2 => The selection of oil plays an important role in Ayurvedic therapy. Different herbal oils are chosen depending on the individual\'s constitution and health condition.
+
+Some commonly used classical oi
+  blog_section_title_3 => Who Can Benefit from Regular Abhyanga
+  blog_section_content_3 => Abhyanga is suitable for many individuals as part of a preventive wellness routine. It can be particularly beneficial for:
+<ul>
+ 	<li>People experiencing high levels of stress</li>
+ 	<li>Individual
+  blog_section_title_4 => Supporting Joint Health, Circulation, and Mental Relaxation
+  blog_section_content_4 => One of the key advantages of Abhyanga is its combined impact on both the body and mind. While the oils nourish the skin and joints, the rhythmic massage movements stimulate circulation and help relax 
+  blog_section_title_5 => Abhyanga in Ayurvedic Wellness Care
+  blog_section_content_5 => Preventive healthcare has always been central to Ayurveda. Simple practices such as Abhyanga help maintain balance in the body, improve tissue nourishment, and support overall well-being.
+
+At Coimba
+  blog_section_title_6 => Supporting Joint Health, Circulation, and Mental Relaxation
+  blog_section_content_6 => One of the key advantages of Abhyanga is its combined impact on both the body and mind. While the oils nourish the skin and joints, the rhythmic massage movements stimulate circulation and help relax 

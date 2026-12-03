@@ -1,0 +1,349 @@
+.theme-footer {
+    padding: 0;
+    padding-top: 120px;
+    padding-bottom: 30px;
+    z-index: 1;
+
+    &::before {
+        @extend %extra;
+        left: 0;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, rgba($color: #000000, $alpha: .8) 0%, rgba($color: #000000, $alpha: 1) 100%);
+        z-index: -1;
+    }
+
+    .footer-top {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+
+        @include respond-below(tab) {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .content-block {
+            h2 {
+                color: $white;
+                margin-bottom: 24px;
+
+                span {
+                    color: $white;
+                    display: block;
+                    opacity: .85;
+                }
+            }
+
+            p {
+                font-size: 18px;
+                line-height: 35px;
+                color: $white;
+                margin: 0;
+                max-width: 70%;
+
+                @include respond-below(tab) {
+                    margin: 0 auto;
+                }
+            }
+
+            @include respond-below(tab) {
+                text-align: center;
+            }
+        }
+    }
+
+    .line-sp {
+        background-color: rgba($color: $white, $alpha: .15);
+        width: 100%;
+        height: 1px;
+        clear: both;
+        margin: 50px auto;
+
+        &.line-sp-btm {
+            margin-bottom: 30px;
+        }
+    }
+
+    .col-footer-about {
+        @include respond-below(tab) {
+            width: 100%;
+        }
+    }
+
+    .col-footer-links {
+        @include respond-below(tab) {
+            width: 100%;
+        }
+    }
+
+    .footer-content-block {
+        @include respond-below(tab) {
+            text-align: center;
+        }
+
+        .title {
+            color: $white;
+            margin-bottom: 24px;
+
+            span {
+                display: block;
+                color: #00B150;
+
+                @include respond-below(tab) {
+                    display: inline-block;
+                }
+            }
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 35px;
+            color: $white;
+            margin: 0;
+            max-width: 50%;
+
+            @include respond-below(tab) {
+                max-width: 100%;
+            }
+        }
+
+        .cta-block {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-top: 50px;
+
+            @include respond-below(tab) {
+                justify-content: center;
+                text-align: left;
+            }
+
+            .icon {
+                width: 50px;
+                height: 50px;
+                border-radius: 10px;
+                background-color: $white;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                img,
+                svg {
+                    width: 20px;
+                    height: 24px;
+                }
+
+                svg {
+                    path {
+                        fill: $primary !important;
+                    }
+                }
+            }
+
+            .text-block {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+                .label-title {
+                    font-size: 15px;
+                    color: $yellow;
+                    font-weight: 500;
+                    line-height: 1;
+                }
+
+                .number {
+                    font-size: 18px;
+                    line-height: 1;
+                    color: $white;
+                    font-weight: 500;
+                }
+            }
+        }
+    }
+
+    .footer-details-block {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+
+        @include respond-below(tab) {
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer-links {
+            @include respond-below(tab) {
+                text-align: center;
+                width: 100%;
+                border-bottom: 1px solid rgba(255, 255, 255, .15);
+                padding-bottom: 50px;
+                margin-bottom: 50px;
+            }
+            h4 {
+                font-size: 18px;
+                color: $white;
+                font-weight: 500;
+                text-transform: uppercase;
+                margin-bottom: 24px;
+            }
+
+            ul {
+                li {
+                    a {
+                        font-size: 18px;
+                        color: rgba($color: $white, $alpha: .85);
+                        font-weight: 300;
+                    }
+                }
+            }
+        }
+
+        .footer-contact {
+
+            @include respond-below(tab) {
+                text-align: center;
+                width: 100%;
+                border-bottom: 1px solid rgba(255, 255, 255, .15);
+                padding-bottom: 50px;
+                margin-bottom: 50px;
+            }
+
+            h4 {
+                font-size: 18px;
+                color: $white;
+                font-weight: 500;
+                text-transform: uppercase;
+                margin-bottom: 24px;
+            }
+
+            p {
+                font-size: 18px;
+                color: rgba($color: $white, $alpha: .85);
+                font-weight: 300;
+            }
+
+            .get-location-btn {
+                border: 1px solid rgba($color: $white, $alpha: .5);
+                background-color: rgba($color: $white, $alpha: .05);
+                backdrop-filter: blur(15px);
+                border-radius: 10px;
+                padding: 15px 24px;
+                display: flex;
+                align-items: center;
+                gap: 16px;
+                font-size: 15px;
+                color: $white;
+                font-weight: 500;
+                width: fit-content;
+                margin-top: 50px;
+
+                @include respond-below(tab) {
+                    margin: 0 auto;
+                    margin-top: 30px;
+                }
+
+                .icon {
+                    width: 16px;
+                    height: 19px;
+                    display: flex;
+
+                    svg {
+                        path {
+                            fill: $white !important;
+                        }
+                    }
+                }
+
+                &:hover {
+                    border-color: $yellow;
+                    color: $yellow;
+
+                    svg {
+                        path {
+                            fill: $yellow !important;
+                        }
+                    }
+                }
+            }
+        }
+
+        .footer-social-links {
+            h4 {
+                font-size: 18px;
+                color: $white;
+                font-weight: 500;
+                text-transform: uppercase;
+                margin-bottom: 24px;
+            }
+
+            ul {
+                display: flex;
+                align-items: center;
+                gap: 16px;
+
+                li {
+                    a {
+                        color: $white;
+
+                        &:hover {
+                            color: $yellow;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @include respond-below(tab) {
+        .copy-row {
+            flex-direction: column-reverse;
+            gap: 16px;
+        }
+        .col-copy, .col-other-links {
+            width: 100%;
+        }
+    }
+
+    .copy-block {
+        p {
+            font-size: 18px;
+            color: $white;
+            margin: 0;
+            font-weight: 300;
+        }
+
+        @include respond-below(tab) {
+            text-align: center;
+        }
+    }
+
+    .other-links {
+        ul {
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 30px;
+
+            @include respond-below(tab) {
+                justify-content: center;
+            }
+
+            li {
+                a {
+                    font-size: 18px;
+                    color: $white;
+                    font-weight: 300;
+                }
+            }
+        }
+    }
+}
